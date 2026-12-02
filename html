@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html>
+<nav class="navbar">
+    <div class="logo">Cox's Bazar Guide</div>
+    <!-- thanks to google for the toggle menu lol--->
+    
+    <!--   The hidden checkbox that tracks clicks -->
+    <input type="checkbox" id="menu-toggle">
+    
+    <!--  The 3 horizontal lines of the home button?-->
+    <label for="menu-toggle" class="burger-btn">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+    </label>
+    
+    <!--   the  sort of existing travel section links -->
+    <ul class="nav-links">
+        <li><a href="#beaches">Why you should come</a></li>
+        <li><a href="#geography">location ,geography and climate and Animals</a></li>
+        <li><a href="#food">Food and desserts</a></li>
+        <li><a href="#planners">Travel planners</a></li>
+        <li> <a href="#history_heading"> The wonderful history of this area</a></li>
+        <li> <a href="#credits">Credits </a></li>
+    </ul>
+</nav>
+
+    <head>
+    <!-- thanks to dream and classic kid for the html comment --> 
+        <meta charset="utf-8">
+        <title>Travel to cox's bazaar </title>
+        <style>
+         /*thanks @dream for the css comment */
+          body {
+             /* the bacground and fount and align of the
+             rest*/  
+             
+             /* this is my account's project*/
+             
+             
+             background-color: rgb(204, 225, 240); 
+             font-family: monospace;
+             text-align: center;   
+          } 
+          /* color for heading and .des and .lists and links*/ 
+          h1 {
+              color: deeppink;
+              font-family:georgia;
+          }      
+          h2 {
+              color: orange;
+              font-family:georgia;
+          }     
+          h3 {
+              color: rgb(12, 138, 121);
+              font-family:georgia;
+          } 
+          h4 {
+              color: firebrick;
+              font-family:georgia;
+          }
+          h5 {
+              color: rgb(161, 93, 21);
+              font-family:georgia;
+          }
+          .des {
+              color: rgb(68, 107, 78);
+              font-family:georgia;
+          } 
+          .list1 {
+              color: purple;
+              font-family:georgia;
+          }
+          .list2 {
+              color:  blue ;
+              font-family:georgia;
+          }
+          .list3 { 
+              color:royalblue;
+              font-family:georgia;
+          } 
+          .list4 {
+              color: olive;
+              font-family:georgia;
+          }
+          .list5{
+              color: purple;
+              font-family:georgia;
+          }
+          .package{
+              color:chocolate;
+              font-family:georgia;
+          }
+          #luxury{
+              color:forestgreen ;
+              font-family:georgia;
+          }
+          #history_heading{
+              color:grey;
+              font-family:georgia;
+          } 
+           a  {
+              color:red;
+              font-family:georgia;
+          }
+          
+          .history{
+              color:Indianred;
+              font-family:georgia;
+          }
+          
+          #geography_and_climate_heading {
+              color:MediumSlateBlue;
+              font-family:georgia;
+          }
+          
+          .geography_climate{
+              color:blueviolet;
+              font-family:georgia;
+          }
+          
+          .credits{ 
+              color:MediumSeaGreen;
+              family-font: georgia ;
+          }
+          
+           /* --- Navbar Layout (i crashing out)--- */
+   .navbar {
+    background-color: #1E90FF; /* Dogerblue because i like it  */
+    padding: 15px 20px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/*   the menu button mechanics   */
+#menu-toggle {
+    display: none; /* Hide the  *vomits* looking ugly default square checkbox thing */
+}
+
+.burger-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 26px;
+    height: 18px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.burger-line {
+    height: 3px;
+    width: 100%;
+    background-color: white; /* White bars to pop against the blue bar :)  */
+    border-radius: 3px;
+}
+
+/*   the dropdown links drawer      */
+.nav-links {
+    /*   this blur the dropbox a bit */
+    backdrop-filter: blur(2px) grayscale(60%);
+    display: none; /* Hidden by default until the user clicks */
+    list-style-type: none;
+    margin: 1;
+    padding: 8px 0;
+    position: absolute;
+    top: 100%; /* Sits exactly under the navbar */
+    right: 0;
+    width: 180px;
+    background-color: #ADD88E6; /* dude how is this posibble i was trying to change the color ToT */
+    box-shadow: -2px 4px 5px rgba(0,0,0,0.2);
+}
+
+.nav-links li {
+    text-align: center;
+    padding: 12px 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    display: block;
+}
+
+.nav-links a:hover {
+    background-color: #0d47a1; /* Darkens line on hover */
+}
+
+/* ---this is mandatory please do not change--- */
+/* When the hidden checkbox is checked, show the navigation list! */
+#menu-toggle:checked ~ .nav-links {
+    display: block;
+}
+
+        </style>
+    </head>
+    <body>
+    
+    <!--- btw most of these images are from wikipedia commons --->
+    <!-- this is the heading part --> 
+        <h1>Travel to Cox's Bazar</h1>
+        
+        <!-- i have to work on the readabilty tbh --->
+        
+       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Cox%27s_Bazaar_Sunset_Sep2019.jpg/960px-Cox%27s_Bazaar_Sunset_Sep2019.jpg" width="426"  >
+
+        <!-- this is the reasons why you shold visit  --> 
+        <h2 id="beaches">Why should you visit Cox's Bazar?</h2>
+        
+        <p class="des">Well, these are my reasons why you should visit it:</p>
+        
+        <ol class="list1">
+            <li>It is very beautiful</li>
+            
+            <li>There are delicious foods</li>
+            
+            <li>It is the longest sea beach in the world!!!</li>
+            
+            <li>it has a very beautiful scenery</li>
+        </ol>
+<!-- this list is about the location of cox bazar --> 
+        <h3 id="geography">Location</h3>
+        <ul class="list2">
+            <li>Country: Bangladesh</li>
+             
+            <li>District: Chattogram</li>
+            
+            <li>Exact location: 150 km (93 mi) to the south of Chittagong</li>
+        </ul>
+       <!-- these are the animals of cox bazar --> 
+        <h4>Animals of Cox's Bazar</h4>
+        
+        <img src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/animals/snake_green-tree-boa.png" width="281">
+        
+        <!----this is a link about animals and plants of cox bazar-->
+          <a href="https://www.inaturalist.org/places/cox-s-bazar"><br>click here to learn more about the creatures of cox's bazaar</a>
+
+        <p class="des">There are many animals in Cox's Bazar. These are the common ones:</p>
+        
+        <ul class="list3">
+            <li>ghost crabs</li>
+            
+            <li>Dolphins</li>
+            
+            <li>Snakes (so, be careful)</li>
+            
+            <li>Seagulls</li>
+            
+            <li> jellyfish (also be carful)</li>
+        </ul>
+<!-- this is the food part of cox bazar --> 
+        <h3 id="food">Food and Desserts</h3>
+        
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Fish_Fries_by_Nasir_Khan.jpg/960px-Fish_Fries_by_Nasir_Khan.jpg" width="317">
+        
+        <p class="des">There are so many foods and desserts in Cox's Bazar, but these are a must try!!!!!</p>
+        
+        <ol class="list4">
+      <!--this is a list of foods of cox bazaar-->       
+            <li>vapa ellish(steamed fish)</li>
+            
+            <li>nappi( A fermented fish paste used as a pungent mostly in curry.)</li>
+            
+            <li >Chicken/Fish Laksu(a very savory noodle very spicy)</li>
+            <li>chitol fish baza(fried fish) </li>
+            
+            <li>shutki(dried fish)</li>
+            
+            <li>Rakine milk tofu</li>
+            
+            <li>Chamcham and rashagolla</li>
+            
+        </ol>
+   <!---this is the part if you need to know about the travel plan--->    
+<h2 id="planners">Travel planners </h2>
+<p class="des"> Right you have decided you will go to cox's bazar,thats great! .<br>
+
+But if you dont know where should you go for to stay and who should be<br>
+
+your travel planner dont worry!. This webpage has all you need to know before going to cox's bazar without spoiling too much,scroll down to find the imformation that you just need.   </p>
+
+     <p class="list5">These are the recommended travel planners: </p>
+     <ul class="list5">
+     
+         <li>Tour Planners Ltd.:<em> A well-established agency that provides highly structured and customizable domestic holiday packages. They handle<br> everything from logistics to sightseeing, making them an excellent choice for a well-rounded trip.</em><br> </li>
+         
+         <li><br>Green Belt Tourism: <em>Widely trusted and experienced in organizing domestic trips, they offer fully transparent Cox's Bazar packages with no hidden costs. They are highly rated for both family and corporate group tours</em>  </li>
+         
+         <li> <br>Cox's Bazar Tours & Travels: <em>A prominent local travel agency headquartered right in the area. They are perfect if you want on-the-ground local expertise, offering end-to-end services including air ticketing and hotel reservations.</em></li>
+         
+         
+         <li><br>ShareTrip: <em>As one of Bangladesh's premier travel platforms, you can use the ShareTrip Travel Guide to browse top places, tips, and build your own custom Cox's Bazar itinerary</em></li>
+         
+         
+     </ul>
+     <!--this is the average package info -->
+     <p class="package">Did you decide a travel planner? Great! the Average planner package contains<br>(by the way  <strong>most</strong> average packege planner costs between $50-$150 per person althrough the luxury package costs like $160-$200+ per person): </p>
+     <ul class="package">
+         <li>Transportation: Round-trip Non-AC or AC bus from Dhaka (or round-trip domestic flights for premium packages). </li> 
+         <li><br>Accommodation: 2 nights in a standard, 3-star, or 5-star hotel near the beach (like Sugandha or Laboni points).</li>
+         <li><br>Meals: Daily buffet or fixed-menu meals (breakfast, lunch, and dinner featuring local seafood and traditional Bangladeshi dishes).</li>
+         <li><br>Sightseeing & Tours: Guided day trips to key attractions such as Himchari Waterfall, Inani Beach, and Marine Drive.</li>
+         <li><br>Local Travel: Local transport (like an open jeep or CNG) and all entry/parking fees for tourist spots</li>
+     </ul>
+     <!--this is the luxury plan info -->
+     <p id="luxury">Now we seen the average one if you want to be fancy the luxury package contains like most of the elements of the normal package but it has extra remedies like:</p>
+     <ul id="luxury">
+         <li><br>Flights: Round-trip airfare (Dhaka  ⇋ Cox's Bazar) with all taxes.</li>
+         <li><br>Transfers: Private or shuttle airport-hotel-airport pick-and-drop services.</li>
+         <li><br>Accommodation: 2 nights in a 4 or 5-star property (e.g., Sayeman Beach Resort, Long Beach Hotel, Ocean Paradise, or Royal Tulip Sea Pearl Beach Resort)(out of all of them i would recommend Sea Pearl its worth the money and im saying this out of experience XD).</li>
+         <li><br>Dining and Amendities: Daily buffet breakfast and Complimentary Wi-Fi, and access to resort swimming pools and fitness centers</li>
+         </ul>
+          
+         <!---this part is about the history of cox's bazzar --->
+         <h2 id="history_heading">The history of cox's bazaar</h2>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Admiralty_Chart_No_3493_Cox%27s_Bazaar_to_Mayu_River%2C_Published_1964.jpg/960px-Admiralty_Chart_No_3493_Cox%27s_Bazaar_to_Mayu_River%2C_Published_1964.jpg" width="377"  >
+          
+           <a href="https://en.wikipedia.org/wiki/Cox%27s_Bazar"><br>click here to learn more about the history of cox's bazaar</a>
+         <p class="history">During the early 9th century, the greater Chittagong area, including Cox's Bazar, was under the rule of <a href="https://en.wikipedia.org/wiki/Arakan"><em>Arakan </em></a>
+         
+         kings until its conquest by the <a href="https://en.wikipedia.org/wiki/Mughal_Empire"><em>Mughal</em></a> in 1666.  When the Mughal Prince <a href="https://en.wikipedia.org/wiki/Shah_Shuja_(Mughal_prince) "><strong>Shah Shuja</strong></a>
+         
+         
+         was passing through the hilly terrain of the present-day Cox's Bazar on his way to Arakan, he was attracted to its scenic and captivating beauty. He commanded his forces to camp there. His retinue of one thousand palanquins stopped there for some time. A place named 
+         
+         <a href="https://en.wikipedia.org/wiki/Dulahazara_Union ">Dulahazara</a>
+         
+         , meaning "one thousand plaquins"  , still exists in the area. After the Mughals, the place came under the control of the Tipras and the Arakanese, followed by the Portuguese and then the British. </p>
+         
+         <p class="history">The name Cox's Bazar originated from  <a href="https://en.wikipedia.org/wiki/East_India_Company"><em>British East Indian  Company (EIC)</em>
+         
+         </a> official <a href="https://en.wikipedia.org/wiki/Hiram_Cox "><strong>Hiram Cox </strong></a>
+         
+         , who was appointed as the Superintendent of Palonki (today's Cox's Bazar) outpost. He succeeded <a href="https://en.wikipedia.org/wiki/Warren_Hastings"><strong>Warren Hastings</strong>   
+         </a>, who became the Governor of Bengal following the passage of the <a href="https://en.wikipedia.org/wiki/Regulating_Act_1773 "> <strong>Regulating Act 1773</strong></a>.
+         
+         
+         Cox embarked upon the task of rehabilitation and settlement for the Arakanese refugees in the area.  He rehabilitated many refugees in the area, but died in 1799 before finishing his work. To commemorate him,
+         
+         a market was established and named after him, called Cox's Bazar. Cox's Bazar was first established in 1854 and became a municipality in 1869.  </p>
+         
+         <!---this is the part about geography of cox's bazaar  ---->
+         <h2 id="geography_and_climate_heading">Geography & Climate</h2>
+         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Cox%27s_Bazar_panorama.jpg/960px-Cox%27s_Bazar_panorama.jpg" width="404"  >
+         
+         <!--- if you saw this just make sure you know you are a cool person! idk what to say but i want to sing a song its a really fire song ;lets go ; 
+         Black holeeee! 
+         Black holee!
+         Black hole save me!
+         what is happening
+         Black holeeee save me-
+         I just want my friends >:(.
+         
+        thank you thank you :)--->
+         <p class="geography_climate">Cox's Bazar is located 150 km (93 mi) south of the divisional headquarter city of <strong>Chittagong</strong>
+         . Cox's Bazar town has an area of 6.85 km2 (2.64 sq mi), and is bounded by Bakkhali River on the north and East, Bay of Bengal in the West, and Jhilwanj Union in the south.<br>
+         The beach in Cox's Bazar has a gentle slope and with a length of 120 km (75 mi) and is one of the 
+         <strong>longest</strong> natural sea beaches of South East Asia.<br>
+         Cox's Bazar lies on a coastal plain in the southeastern corner of Bangladesh. From above, the plain appears to bulge out into the <strong>Bay of Bengal.</strong>
+         <br>
+         Along the shore is an extensive area of beach and dunes. Most of the city is built on a <strong>floodplain</strong>
+         that is lower in elevation than the dunes,<br>
+         
+         making it more susceptible to flooding due to cyclones and storm surges.<br>
+         
+         <em>The Cox's Bazar coastal plain was formed after the sea reached its present level around 6,500 years ago</em>,
+         <br>
+         with the area of the current floodplain originally forming a sediment sink that has since been gradually filled in by the 
+         <strong>Bakkhali river</strong> as well as smaller streams coming down from the hills.
+         
+         <br>
+         The climate of Bangladesh is mostly determined by its location in the tropical <strong>
+         monsoon climate</strong>
+         region: high temperatures, heavy rainfall, and generally excessive humidity, with distinct seasonal variations.<br>
+         The climate of Cox's Bazar is mostly similar to the rest of the country ,
+         but with an even wetter southwest monsoon season due to its coastal location.<br>
+         The annual average temperature in Cox's Bazar is a maximum of 30.1 °C (86.2 °F) 
+         and a minimum of 22.0 °C (71.6 °F).<br> The average <strong>annual</strong> rainfall is 
+         <strong>3,524 mm (138.7 in).</strong> </p>
+         
+         <!-- this is the credits -->
+         <h2 class="credits" id="credits">Credits</h2>
+         <img src="https://cdn.kastatic.org/third_party/javascript-khansrc/live-editor/build/images/avatars/avatar-team.png" width="344"  >
+         <p class="credits">credits to:</p>
+         <ul class="credits">
+          <li>@sunshine for   the code (thats me) </li>
+          
+          <li>images of cox bazaar and its map from wikimedia commons.</li>
+          
+          <li>information of the geography and climate and history of cox's bazaar from wikimedia.</li>
+          
+          <li>credits to Mehedi Abedin on wikimedia commons for the first image which is under the first heading.</li>
+          
+          <li>credits to Nasir Khan for the baza (fried) fish image on wikipedia commons. </li>
+          
+          <li>credits to the United Kingdom Hydrographic Office for the cox bazaar map on wikimedia.</li>
+          
+          <li>credits to Ziaul Hoque for the paranoma cox's bazaar image on the official wikipedia website to know more <a href="https://en.wikipedia.org/wiki/Cox%27s_Bazar#Tourism"> Visit here.</a> </li>
+          
+          <li>credits to @Duke  for making the websitte interactive like big shoutout to him btw.</li>
+          <li> credits to @Codesprite for the hamburger design idea and help on getting me started with svgs lol </li>
+         </ul>
+         
+        
+    </body> 
+</html>
